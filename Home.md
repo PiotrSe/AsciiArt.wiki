@@ -25,3 +25,8 @@ Output animated ascii gif file:
 
 ![matrix09_14_26_257558](https://user-images.githubusercontent.com/29537981/185565012-308699b0-22f2-4948-b0b7-4d7c46d27c73.gif)
 
+
+[Link to a working solution](https://ascii-magic.herokuapp.com/)
+
+Enjoy! :)
+
